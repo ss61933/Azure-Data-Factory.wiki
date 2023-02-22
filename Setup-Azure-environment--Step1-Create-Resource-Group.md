@@ -1,6 +1,9 @@
 1 Enter Resource group name ExploreandLearnRGDev
+
 2 Select the region closer to your physical location to get better performance
+
 3 Skip Intermediate options
+
 4 Add a tag for identification DEVRG
 
 
